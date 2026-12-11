@@ -8,6 +8,8 @@ M.categories = {
 	"lions",
 	"pandas",
 	"dinosaurs",
+	"owls",
+	"foxes",
 }
 
 utils.lazy_load(M, "ascii.animals.", M.categories)

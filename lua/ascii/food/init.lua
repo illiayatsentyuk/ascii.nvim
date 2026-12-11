@@ -3,9 +3,10 @@ local utils = require("ascii.utils")
 local M = {}
 
 M.categories = {
-	"onepiece",
+	"coffee",
+	"snacks",
 }
 
-utils.lazy_load(M, "ascii.anime.", M.categories)
+utils.lazy_load(M, "ascii.food.", M.categories)
 
 return M

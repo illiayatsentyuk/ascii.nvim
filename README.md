@@ -132,8 +132,8 @@ To fuzzy search. The name is the path you can use in your config.
   - [Lions](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/animals/lions.lua)
   - [Pandas](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/animals/pandas.lua)
   - [Dinosaurs](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/animals/dinosaurs.lua)
-- Anime
-  - [One Piece](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/anime/onepiece.lua)
+  - [Owls](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/animals/owls.lua)
+  - [Foxes](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/animals/foxes.lua)
 - Movies
   - [Starwars](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/movies/starwars.lua)
   - [Toystory](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/movies/toystory.lua)
@@ -154,12 +154,42 @@ To fuzzy search. The name is the path you can use in your config.
   - [Hydra](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/misc/hydra.lua)
   - [Skulls](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/misc/skulls.lua)
   - [Krakens](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/misc/krakens.lua)
+  - [Ghosts](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/misc/ghosts.lua)
+  - [Robots](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/misc/robots.lua)
 - Text
   - [Slogons](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/text/slogons.lua)
   - [Neovim](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/text/neovim.lua)
   - [Doom](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/text/doom.lua)
+  - [Coding](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/text/coding.lua)
 - Planets
   - [Planets](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/planets/planets.lua)
+- Space
+  - [Rockets](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/space/rockets.lua)
+  - [UFOs](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/space/ufos.lua)
+  - [Astronauts](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/space/astronauts.lua)
+- Nature
+  - [Trees](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/nature/trees.lua)
+  - [Mountains](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/nature/mountains.lua)
+  - [Ocean](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/nature/ocean.lua)
+  - [Sky](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/nature/sky.lua)
+  - [Flowers](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/nature/flowers.lua)
+  - [Camping](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/nature/camping.lua)
+- Food
+  - [Coffee](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/food/coffee.lua)
+  - [Snacks](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/food/snacks.lua)
+- Japan
+  - [Places](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/japan/places.lua)
+  - [Nature](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/japan/nature.lua)
+  - [Culture](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/japan/culture.lua)
+  - [Samurai](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/japan/samurai.lua)
+  - [Food](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/japan/food.lua)
+  - [Text](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/japan/text.lua)
+  - [Big](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/japan/big.lua)
+- Vibes
+  - [Lofi](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/vibes/lofi.lua)
+  - [Retro](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/vibes/retro.lua)
+  - [Cozy](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/vibes/cozy.lua)
+  - [Text](https://github.com/MaximilianLloyd/ascii.nvim/blob/master/lua/ascii/vibes/text.lua)
 
 ## Create your own and contribute
 

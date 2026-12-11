@@ -3,7 +3,6 @@ local M = {}
 
 M.categories = {
 	"animals",
-	"anime",
 	"text",
 	"misc",
 	"gaming",
@@ -11,6 +10,11 @@ M.categories = {
 	"movies",
 	"computers",
 	"cartoons",
+	"space",
+	"nature",
+	"food",
+	"japan",
+	"vibes",
 }
 
 utils.lazy_load(M, "ascii.", M.categories)

@@ -6,6 +6,8 @@ M.categories = {
 	"skulls",
 	"krakens",
 	"hydra",
+	"ghosts",
+	"robots",
 }
 
 utils.lazy_load(M, "ascii.misc.", M.categories)
